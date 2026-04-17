@@ -1,0 +1,76 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Fascinate&family=Pompiere&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fascinate&display=swap');
+:root {
+    --dark-green: #0A3323; 
+    --moss-green: #839958;
+    --beige: #F7F4D5; 
+    --rosy-brown: #D3968C;
+    --midnight-green: #105666; 
+}
+
+body{
+    background: #0A3323;
+}
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    background-position: 30% 30%;
+    display: block;
+    align-items: center;
+    justify-content: center;
+    color: var(--rosy-brown);
+}
+
+.hero-section h1 {
+    font-family: "Fascinate", system-ui;
+    font-weight: 600;
+}
+
+.hero-section .lead {
+    font-size: 1.5rem;
+}
+
+.work-card img {
+    height: 300px;
+    object-fit: cover;
+    border-radius: 0;
+}
+.work-card {
+    background-color: var(--beige);
+    font-family: "Mulish", sans-serif;
+}
+.map {
+    columns: 3em
+}
+.carousel-inner img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+}
+.btn {
+    background-color: var(--midnight-green);
+    border-radius: 1em;
+    border-color: white;
+}
+
+.btn:hover {
+    background-color: black;
+    border-color: #23231A;
+}
+.lead.mb-4 {
+    font-size: 3em;
+    color: #6096BA;
+}
+p {
+    font-family: "Pompiere", sans-serif;
+    font-weight: 400;
+    font-style: bold;
+    
+ }
+    
+h2 {
+font-family: "Pompiere", sans-serif;
+    font-weight: 700;
+    color: black;
+}
